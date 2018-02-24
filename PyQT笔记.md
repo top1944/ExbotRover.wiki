@@ -1,0 +1,1 @@
+https://askubuntu.com/questions/827005/how-to-install-eric-6-on-ubuntu-16-04
