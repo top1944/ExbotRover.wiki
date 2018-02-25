@@ -35,3 +35,7 @@ Example of Moving Joints:
 We welcome any contributions to this repo and encourage you to fork the project then send pull requests back to this parent repo. Thanks for your help!
 
 https://github.com/ros-simulation/gazebo_ros_demos
+
+
+
+https://github.com/ros-controls/ros_control/wiki
